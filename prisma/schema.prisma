@@ -1,0 +1,40 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model InterviewSession {
+  id           String        @id @default(cuid())
+  studentName  String
+  skills       String
+  targetRole   String
+  difficulty   String
+  status       String        @default("IN_PROGRESS")
+  overallScore Float?
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  questions    InterviewQuestion[]
+}
+
+model InterviewQuestion {
+  id            String          @id @default(cuid())
+  sessionId     String
+  questionText  String
+  difficulty    String
+  answerText    String?
+  correctness   Int?
+  depth         Int?
+  relevance     Int?
+  totalScore    Int?
+  feedback      String?
+  strengthsJson String?
+  improvementsJson String?
+  createdAt     DateTime        @default(now())
+  session       InterviewSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, createdAt])
+}
