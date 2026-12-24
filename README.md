@@ -131,16 +131,16 @@ This is a functional assignment starter, not a certified production system. Actu
 
 ### ScreenShots
 
-![Screenshot 1](screenshots/screenshot.jpeg)
+![Screenshot 1](./screenshots/screenshot.jpeg)
 
-![Screenshot 2](screenshots/screenshot1.jpeg)
+![Screenshot 2](./screenshots/screenshot1.jpeg)
 
-![Screenshot 3](screenshots/screenshot2.jpeg)
+![Screenshot 3](./screenshots/screenshot2.jpeg)
 
-![Screenshot 4](screenshots/screenshot3.jpeg)
+![Screenshot 4](./screenshots/screenshot3.jpeg)
 
-![Screenshot 5](screenshots/screenshot4.jpeg)
+![Screenshot 5](./screenshots/screenshot4.jpeg)
 
-![Screenshot 6](screenshots/screenshot5.jpeg)
+![Screenshot 6](./screenshots/screenshot5.jpeg)
 
 
