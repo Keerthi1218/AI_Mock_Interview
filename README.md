@@ -139,7 +139,7 @@ This is a functional assignment starter, not a certified production system. Actu
 
 ![Screenshot 4](./screenshots/Screenshot3.jpeg)
 
-![Screenshot 5](./screenshots/Screenshot4.jpeg)
+![Screenshot 5](screenshots/Screenshot4.jpeg)
 
 ![Screenshot 6](./screenshots/Screenshot5.jpeg)
 
