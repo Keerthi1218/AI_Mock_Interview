@@ -1,4 +1,4 @@
-# PrepPilot — Scalable AI-Powered Adaptive Mock Interview System
+# Scalable AI-Powered Adaptive Mock Interview System
 
 A full-stack starter implementation for the assignment. It uses Next.js App Router + TypeScript, Gemini API, PostgreSQL + Prisma, adaptive follow-up questions, answer scoring, session persistence, and a k6 concurrency simulation.
 
@@ -127,8 +127,20 @@ See [`docs/test-cases.md`](docs/test-cases.md) for 10 acceptance test cases cove
 ## Important limitations
 This is a functional assignment starter, not a certified production system. Actual support for 500 simultaneous AI interview sessions depends on hosting capacity, PostgreSQL connection pooling, Gemini API quotas, rate limiting, and queue infrastructure. Run and document real load tests before claiming the target has been achieved.
 
-## Suggested GitHub submission
-1. Create a new GitHub repository.
-2. Upload the project source, excluding `.env.local` and `node_modules`.
-3. Add screenshots of the setup screen, interview question, evaluation, and report.
-4. Include actual test results and note any environment limitations honestly.
+## Screenshots
+
+### ScreenShots
+
+![Screenshot 1](screenshots/screenshot.jpeg)
+
+![Screenshot 2](screenshots/screenshot1.jpeg)
+
+![Screenshot 3](screenshots/screenshot2.jpeg)
+
+![Screenshot 4](screenshots/screenshot3.jpeg)
+
+![Screenshot 5](screenshots/screenshot4.jpeg)
+
+![Screenshot 6](screenshots/screenshot5.jpeg)
+
+

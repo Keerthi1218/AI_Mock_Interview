@@ -27,6 +27,7 @@
         "./*"
       ]
     },
+    "esModuleInterop": true
     // "esModuleInterop": true
   },
   "include": [
